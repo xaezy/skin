@@ -8,12 +8,12 @@
 # THE SKINS FOR TRUE CHUDS
 
 ## [**xan_nm2**](https://archive.org/download/xan_nm2/xan_nm2.osk)
-![screenshot011.jpg](https://raw.githubusercontent.com/xaezy/skins/refs/heads/main/screenshot011.jpg)
+![screenshot011.jpg](https://raw.githubusercontent.com/xaezy/skin/refs/heads/main/screenshot011.jpg)
 
 
 ## [**hima pap vax**](https://archive.org/download/hima-pap-vax/hima%20pap%20vax.osk)
-![screenshot010.jpg](https://raw.githubusercontent.com/xaezy/skins/refs/heads/main/screenshot010.jpg)
+![screenshot010.jpg](https://raw.githubusercontent.com/xaezy/skin/refs/heads/main/screenshot010.jpg)
 
 
 ## [**Aristia(edit) ((Mistya))**](https://archive.org/download/aristia-edit-mistya/Aristia%28Edit%20%28Mistya%29%29.osk)
-![screenshot011.jpg](https://raw.githubusercontent.com/xaezy/skins/refs/heads/main/screenshot012.jpg)
+![screenshot012.jpg](https://raw.githubusercontent.com/xaezy/skin/refs/heads/main/screenshot012.jpg)
